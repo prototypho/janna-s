@@ -1,6 +1,6 @@
 import Marquee from "react-fast-marquee";
 
-const items = ["Editorial", "Runway", "Commercial", "Print", "Lookbook", "Campaign"];
+const items = ["Editorial", "Laufsteg", "Werbung", "Print", "Lookbook", "Kampagne"];
 
 export default function EditorialMarquee() {
   return (

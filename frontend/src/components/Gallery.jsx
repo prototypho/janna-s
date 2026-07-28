@@ -47,10 +47,10 @@ export default function Gallery() {
       <div className="mx-auto max-w-[1400px] px-6 md:px-10">
         <div className="flex items-end justify-between mb-14 md:mb-20">
           <h2 className="font-serif font-light text-5xl md:text-7xl tracking-tight leading-none">
-            The <span className="italic text-stone">Portfolio</span>
+            Das <span className="italic text-stone">Portfolio</span>
           </h2>
           <p className="hidden md:block text-xs tracking-[0.25em] uppercase text-muted mb-2">
-            Selected Frames
+            Ausgewählte Aufnahmen
           </p>
         </div>
 

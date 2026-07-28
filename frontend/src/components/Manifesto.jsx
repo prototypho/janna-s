@@ -21,7 +21,7 @@ export default function Manifesto() {
           transition={{ duration: 0.8 }}
           className="text-[11px] tracking-[0.35em] uppercase text-muted mb-16"
         >
-          About — In Three Chapters
+          Über — In Drei Kapiteln
         </motion.p>
 
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-20 items-start">
@@ -66,7 +66,7 @@ export default function Manifesto() {
               />
             </motion.div>
             <p className="mt-4 text-xs tracking-[0.2em] uppercase text-muted">
-              Studio, Natural Light
+              Studio, Natürliches Licht
             </p>
           </div>
         </div>

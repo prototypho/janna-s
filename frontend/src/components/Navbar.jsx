@@ -3,8 +3,8 @@ import { motion } from "framer-motion";
 
 const LINKS = [
   { label: "Portfolio", id: "portfolio" },
-  { label: "About", id: "about" },
-  { label: "Bookings", id: "contact" },
+  { label: "Über", id: "about" },
+  { label: "Kontakt", id: "contact" },
 ];
 
 export default function Navbar() {

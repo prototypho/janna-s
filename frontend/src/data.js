@@ -13,27 +13,27 @@ export const ABOUT_IMAGE =
 export const GALLERY = [
   {
     url: "https://images.unsplash.com/photo-1704194760975-6b80271ebf98?crop=entropy&cs=srgb&fm=jpg&q=85&w=1000",
-    caption: "Tulle Study",
+    caption: "Tüll-Studie",
     tall: true,
   },
   {
     url: "https://images.unsplash.com/photo-1514960919797-5ff58c52e5ba?crop=entropy&cs=srgb&fm=jpg&q=85&w=1000",
-    caption: "Grey Wall",
+    caption: "Graue Wand",
     tall: false,
   },
   {
     url: "https://images.unsplash.com/photo-1636269076720-f0f59c6c68c6?crop=entropy&cs=srgb&fm=jpg&q=85&w=1000",
-    caption: "Window Light",
+    caption: "Fensterlicht",
     tall: false,
   },
   {
     url: "https://images.unsplash.com/photo-1595280983913-0d2e57a2fc43?crop=entropy&cs=srgb&fm=jpg&q=85&w=1000",
-    caption: "Freckles",
+    caption: "Sommersprossen",
     tall: true,
   },
   {
     url: "https://images.unsplash.com/photo-1726303827945-9c6e9c3a1a63?crop=entropy&cs=srgb&fm=jpg&q=85&w=1000",
-    caption: "The Chair",
+    caption: "Der Stuhl",
     tall: false,
   },
   {
@@ -46,20 +46,20 @@ export const GALLERY = [
 export const CHAPTERS = [
   {
     no: "01",
-    title: "The Gaze",
+    title: "Der Blick",
     body:
-      "Janna carries a stillness rare for her age — a quiet, knowing presence that reads beautifully on camera. Every frame feels considered, never posed.",
+      "Janna besitzt eine für ihr Alter seltene Ruhe – eine stille, wissende Präsenz, die vor der Kamera wunderbar wirkt. Jedes Bild wirkt durchdacht, niemals gestellt.",
   },
   {
     no: "02",
-    title: "The Grace",
+    title: "Die Anmut",
     body:
-      "From studio editorials to soft natural light, she moves with an ease that lets stylists and photographers work freely. Directable, patient, and endlessly curious.",
+      "Von Studio-Editorials bis zu weichem Naturlicht bewegt sie sich mit einer Leichtigkeit, die Stylisten und Fotografen frei arbeiten lässt. Lenkbar, geduldig und unendlich neugierig.",
   },
   {
     no: "03",
-    title: "The Journey",
+    title: "Der Weg",
     body:
-      "Represented for print, commercial and runway. Every booking is coordinated with care by her family to keep the experience joyful, professional and age-appropriate.",
+      "Vertreten für Print, Werbung und Laufsteg. Jede Buchung wird von ihrer Familie mit Sorgfalt koordiniert, damit die Erfahrung freudvoll, professionell und altersgerecht bleibt.",
   },
 ];

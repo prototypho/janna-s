@@ -35,7 +35,7 @@ export default function Hero() {
             transition={{ delay: 1.1, duration: 1 }}
             className="text-[11px] md:text-xs tracking-[0.35em] uppercase text-muted mb-6"
           >
-            Child Fashion Model · Print · Runway
+            Kindermodel · Print · Laufsteg
           </motion.p>
 
           <h1 className="font-serif font-light leading-[0.82] tracking-tight text-charcoal text-[19vw] sm:text-[15vw] lg:text-[8.6vw]">
@@ -57,8 +57,8 @@ export default function Hero() {
             transition={{ delay: 1.3, duration: 1 }}
             className="mt-8 max-w-md text-base md:text-lg leading-relaxed text-stone"
           >
-            A young talent with a quiet, editorial presence. Available for
-            campaigns, lookbooks and runway — represented with care by her family.
+            Ein junges Talent mit einer ruhigen, editorialen Präsenz. Verfügbar für
+            Kampagnen, Lookbooks und Laufsteg – mit Sorgfalt von ihrer Familie vertreten.
           </motion.p>
         </div>
 
@@ -88,8 +88,8 @@ export default function Hero() {
         transition={{ delay: 1.6, duration: 1 }}
         className="mx-auto max-w-[1400px] px-6 md:px-10 mt-10 flex items-center justify-between text-[11px] tracking-[0.2em] uppercase text-muted"
       >
-        <span>Est. Portfolio 2026</span>
-        <span className="hidden sm:inline">Scroll to explore ↓</span>
+        <span>Portfolio 2026</span>
+        <span className="hidden sm:inline">Zum Entdecken scrollen ↓</span>
       </motion.div>
     </section>
   );

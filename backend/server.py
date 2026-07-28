@@ -65,19 +65,19 @@ def _build_email_html(name: str, email: str, message: str) -> str:
       <tr><td align="center">
         <table width="560" cellpadding="0" cellspacing="0" style="background:#ffffff;border:1px solid #D1CCC5;">
           <tr><td style="padding:36px 40px 8px 40px;">
-            <p style="margin:0;font-size:11px;letter-spacing:3px;text-transform:uppercase;color:#8C8A87;">New Booking Enquiry</p>
+            <p style="margin:0;font-size:11px;letter-spacing:3px;text-transform:uppercase;color:#8C8A87;">Neue Kontaktanfrage</p>
             <h1 style="margin:8px 0 24px 0;font-size:28px;font-weight:400;color:#1A1A1A;">Janna Schwartz</h1>
           </td></tr>
           <tr><td style="padding:0 40px;">
-            <p style="margin:0 0 4px 0;font-size:11px;letter-spacing:2px;text-transform:uppercase;color:#8C8A87;">From</p>
+            <p style="margin:0 0 4px 0;font-size:11px;letter-spacing:2px;text-transform:uppercase;color:#8C8A87;">Von</p>
             <p style="margin:0 0 20px 0;font-size:16px;color:#1A1A1A;">{name}</p>
-            <p style="margin:0 0 4px 0;font-size:11px;letter-spacing:2px;text-transform:uppercase;color:#8C8A87;">Email</p>
+            <p style="margin:0 0 4px 0;font-size:11px;letter-spacing:2px;text-transform:uppercase;color:#8C8A87;">E-Mail</p>
             <p style="margin:0 0 20px 0;font-size:16px;color:#1A1A1A;">{email}</p>
-            <p style="margin:0 0 4px 0;font-size:11px;letter-spacing:2px;text-transform:uppercase;color:#8C8A87;">Message</p>
+            <p style="margin:0 0 4px 0;font-size:11px;letter-spacing:2px;text-transform:uppercase;color:#8C8A87;">Nachricht</p>
             <p style="margin:0 0 32px 0;font-size:16px;line-height:1.6;color:#595856;">{safe_message}</p>
           </td></tr>
           <tr><td style="padding:0 40px 36px 40px;border-top:1px solid #EFE6DF;">
-            <p style="margin:24px 0 0 0;font-size:12px;color:#8C8A87;">Reply directly to this email to respond to {name}.</p>
+            <p style="margin:24px 0 0 0;font-size:12px;color:#8C8A87;">Antworten Sie direkt auf diese E-Mail, um {name} zu erreichen.</p>
           </td></tr>
         </table>
       </td></tr>
@@ -124,7 +124,7 @@ async def create_booking(request: BookingRequest):
 
     payload = {
         "to": [CONTACT_RECIPIENT_EMAIL],
-        "subject": f"New booking enquiry from {request.name}",
+        "subject": f"Neue Kontaktanfrage von {request.name}",
         "html": _build_email_html(request.name, request.email, request.message),
         "from_name": EMAIL_FROM_NAME,
         "contact_email": request.email,
