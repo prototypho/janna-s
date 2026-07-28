@@ -1,10 +1,7 @@
 import { useState } from "react";
 import { motion } from "framer-motion";
-import axios from "axios";
 import { toast } from "sonner";
 import { CONTACT } from "../data";
-
-const API = `${process.env.REACT_APP_BACKEND_URL}/api`;
 
 function Field({ id, label, type = "text", value, onChange, textarea }) {
   return (
@@ -42,24 +39,20 @@ function Field({ id, label, type = "text", value, onChange, textarea }) {
 
 export default function Contact() {
   const [form, setForm] = useState({ name: "", email: "", message: "" });
-  const [loading, setLoading] = useState(false);
 
-  const submit = async (e) => {
+  const submit = (e) => {
     e.preventDefault();
     if (!form.name || !form.email || !form.message) {
       toast.error("Bitte füllen Sie alle Felder aus.");
       return;
     }
-    setLoading(true);
-    try {
-      await axios.post(`${API}/bookings`, form);
-      toast.success("Ihre Anfrage wurde gesendet. Wir melden uns bald bei Ihnen.");
-      setForm({ name: "", email: "", message: "" });
-    } catch (err) {
-      toast.error("Etwas ist schiefgelaufen. Bitte versuchen Sie es erneut oder schreiben Sie uns direkt.");
-    } finally {
-      setLoading(false);
-    }
+    const subject = encodeURIComponent(`Kontaktanfrage von ${form.name}`);
+    const body = encodeURIComponent(
+      `Name: ${form.name}\nE-Mail: ${form.email}\n\nNachricht:\n${form.message}`
+    );
+    window.location.href = `mailto:${CONTACT.email}?subject=${subject}&body=${body}`;
+    toast.success("Ihr E-Mail-Programm wird geöffnet…");
+    setForm({ name: "", email: "", message: "" });
   };
 
   return (
@@ -114,11 +107,10 @@ export default function Contact() {
 
           <button
             type="submit"
-            disabled={loading}
             data-testid="contact-submit-button"
-            className="group inline-flex items-center gap-3 bg-charcoal text-pearl px-9 py-4 rounded-full text-xs tracking-[0.2em] uppercase hover:bg-stone transition-colors disabled:opacity-50"
+            className="group inline-flex items-center gap-3 bg-charcoal text-pearl px-9 py-4 rounded-full text-xs tracking-[0.2em] uppercase hover:bg-stone transition-colors"
           >
-            {loading ? "Wird gesendet…" : "Anfrage senden"}
+            Anfrage senden
             <span className="transition-transform duration-300 group-hover:translate-x-1">→</span>
           </button>
         </motion.form>
