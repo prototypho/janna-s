@@ -2,6 +2,7 @@ import "@/App.css";
 import { Toaster } from "sonner";
 import SmoothScroll from "@/components/SmoothScroll";
 import Navbar from "@/components/Navbar";
+import AudioPlayer from "@/components/AudioPlayer";
 import Hero from "@/components/Hero";
 import EditorialMarquee from "@/components/EditorialMarquee";
 import Gallery from "@/components/Gallery";
@@ -16,6 +17,7 @@ function App() {
       <Toaster position="bottom-right" toastOptions={{ style: { fontFamily: "Outfit, sans-serif" } }} />
       <SmoothScroll>
         <Navbar />
+        <AudioPlayer />
         <main>
           <Hero />
           <EditorialMarquee />
