@@ -9,7 +9,7 @@ export default function AudioPlayer() {
   useEffect(() => {
     const audio = audioRef.current;
     if (!audio) return;
-    audio.volume = 0.35;
+    audio.volume = 0.6;
     audio.muted = false;
 
     const tryPlay = () => audio.play().catch(() => {});
