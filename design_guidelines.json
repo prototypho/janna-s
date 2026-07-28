@@ -1,0 +1,135 @@
+{
+  "project_name": "Janna Schwartz - Editorial Kid Model Portfolio",
+  "app_type": "portfolio",
+  "theme_mode": "light",
+  "design_philosophy": "Awwwards Site-of-the-Day level editorial portfolio. Minimal, highly elegant, heavy on negative space. Combines soft pastel aesthetics with high-impact kinetic typography and smooth momentum scrolling. It should feel like a high-end European fashion magazine, not a generic template.",
+  "typography": {
+    "headings": {
+      "font_family": "Cormorant Garamond, serif",
+      "weights": ["300", "400", "500", "600"],
+      "usage": "Use for all major section titles, the kinetic hero name, and manifesto chapter numbers. Apply tracking-tight for modern elegance.",
+      "google_font_url": "https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,400&display=swap"
+    },
+    "body": {
+      "font_family": "Outfit, sans-serif",
+      "weights": ["300", "400"],
+      "usage": "Use for all paragraphs, labels, small UI text, and contact form inputs.",
+      "google_font_url": "https://fonts.googleapis.com/css2?family=Outfit:wght@300;400&display=swap"
+    },
+    "scale": {
+      "h1_hero": "text-5xl md:text-[6vw] leading-none tracking-tighter uppercase",
+      "h2_section": "text-4xl md:text-5xl lg:text-6xl tracking-tight leading-none",
+      "h3_chapter": "text-2xl md:text-3xl lg:text-4xl italic",
+      "body": "text-base md:text-lg leading-relaxed text-charcoal/80",
+      "overline": "text-xs tracking-[0.2em] uppercase font-sans"
+    }
+  },
+  "colors": {
+    "background": {
+      "primary": "#FDFBF7",
+      "secondary": "#F3EFEA",
+      "accent_pastel": "#EFE6DF"
+    },
+    "text": {
+      "primary": "#1A1A1A",
+      "secondary": "#595856",
+      "muted": "#8C8A87"
+    },
+    "interactive": {
+      "button_bg": "#1A1A1A",
+      "button_text": "#FDFBF7",
+      "button_hover": "#333333",
+      "border": "#D1CCC5"
+    }
+  },
+  "visual_enhancers": {
+    "texture": "Add a subtle fixed SVG noise/grain overlay across the entire site (pointer-events-none, opacity-[0.03]).",
+    "image_masks": "Use CSS clip-path or extreme border-radius (e.g., rounded-t-full for arch shapes) for select editorial images.",
+    "borders": "Ultra-thin 1px solid borders using the interactive.border color (#D1CCC5). Never use heavy drop shadows; rely on negative space.",
+    "spacing": "Exaggerated padding. Use py-24 or py-32 for section transitions to allow the layout to breathe."
+  },
+  "layouts": {
+    "hero": {
+      "description": "Kinetic Hero with model name reveal. Left-aligned or centered massive typography revealing 'JANNA' and 'SCHWARTZ' line-by-line using framer-motion overflow-hidden masks. A clipped elegant portrait image that doesn't fill the screen, leaving massive whitespace."
+    },
+    "about_manifesto": {
+      "description": "Numbered manifesto chapters instead of a standard 'About Me'. Split into 3 sections (e.g., '01. The Gaze', '02. The Grace', '03. The Journey'). Staggered layout where text and small supporting images overlap slightly."
+    },
+    "portfolio_gallery": {
+      "description": "Editorial Portfolio Gallery. Not a standard grid. Use an asymmetrical Swiss/Bento grid with clipped/masked frames. Implement parallax scrolling where some images move faster than others on the Y-axis."
+    },
+    "marquee": {
+      "description": "Slow editorial marquee. Pale background (#F3EFEA), large elegant italicized Serif text separated by a minimalist star or diamond (✧). Example: 'EDITORIAL ✧ RUNWAY ✧ COMMERCIAL ✧ PRINT'."
+    },
+    "contact": {
+      "description": "Minimalist Bookings/Contact form. Only ask for Name, Email, and Message. Inputs should have ONLY a bottom border (border-b), no background. Floating labels. Display mother's contact info elegantly (Phone & Email)."
+    }
+  },
+  "motion": {
+    "scroll_engine": "MANDATORY: Install and configure @studio-freight/lenis or lenis for smooth momentum scrolling. It gives the premium 'weight' required for Awwwards-level sites.",
+    "framer_motion": {
+      "text_reveal": "Wrap hero and section headings in a container with overflow-hidden, and animate the text element inside from y: '100%' to y: '0%'.",
+      "image_reveal": "Images should reveal using a clip-path unmasking effect (e.g., initial={{ clipPath: 'inset(100% 0 0 0)' }} animate={{ clipPath: 'inset(0 0 0 0)' }}).",
+      "parallax": "Use useScroll and useTransform from framer-motion to create subtle Y-axis parallax on gallery images (e.g., y: [-50, 50])."
+    }
+  },
+  "components_to_build": [
+    "SmoothScrollWrapper (Lenis integration)",
+    "Navbar (Minimalist, sticky mix-blend-difference or glassmorphism)",
+    "HeroKinetic (Typography animation + primary portrait)",
+    "EditorialMarquee (react-fast-marquee)",
+    "ManifestoChapters (Numbered About section)",
+    "ParallaxGallery (Asymmetrical image grid)",
+    "ContactForm (Minimalist brutalist inputs + mother's details)",
+    "Footer (Large typography 'JANNA', simple links)"
+  ],
+  "accessibility_and_testing": {
+    "contrast": "Ensure the dark charcoal text against the soft pastel backgrounds meets APCA guidelines.",
+    "testing_attributes": "All interactive elements (buttons, inputs, links, form submits) MUST include a 'data-testid' attribute (e.g., data-testid='contact-submit-button')."
+  },
+  "image_urls": [
+    {
+      "category": "hero_portrait",
+      "url": "https://images.unsplash.com/photo-1475821660373-587d74229161?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1NDh8MHwxfHNlYXJjaHw0fHxjaGlsZCUyMG1vZGVsJTIwZWRpdG9yaWFsJTIwcG9ydHJhaXR8ZW58MHx8fHwxNzg1MjQzODY0fDA&ixlib=rb-4.1.0&q=85",
+      "description": "Close-up elegant portrait of girl in black top - Use in Hero section with a sharp or arched clip-path."
+    },
+    {
+      "category": "about_manifesto",
+      "url": "https://images.unsplash.com/photo-1489673446964-e1f989187ddc?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1ODh8MHwxfHNlYXJjaHw0fHxraWQlMjBwb3J0cmFpdCUyMGVsZWdhbnR8ZW58MHx8fHwxNzg1MjQzODQ2fDA&ixlib=rb-4.1.0&q=85",
+      "description": "Girl wearing black choker looking up - Use alongside the '01. The Gaze' chapter in About."
+    },
+    {
+      "category": "gallery_1",
+      "url": "https://images.unsplash.com/photo-1514960919797-5ff58c52e5ba?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1NDh8MHwxfHNlYXJjaHwyfHxjaGlsZCUyMG1vZGVsJTIwZWRpdG9yaWFsJTIwcG9ydHJhaXR8ZW58MHx8fHwxNzg1MjQzODY0fDA&ixlib=rb-4.1.0&q=85",
+      "description": "Girl standing near gray wall - Moody editorial shot for the parallax gallery."
+    },
+    {
+      "category": "gallery_2",
+      "url": "https://images.unsplash.com/photo-1726303828014-e515d5a737fb?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1ODh8MHwxfHNlYXJjaHwyfHxraWQlMjBwb3J0cmFpdCUyMGVsZWdhbnR8ZW58MHx8fHwxNzg1MjQzODQ2fDA&ixlib=rb-4.1.0&q=85",
+      "description": "Girl in blue dress sitting - High fashion vibe for the gallery."
+    },
+    {
+      "category": "gallery_3",
+      "url": "https://images.unsplash.com/photo-1698168868164-a98f64770390?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1NDh8MHwxfHNlYXJjaHwxfHxjaGlsZCUyMG1vZGVsJTIwZWRpdG9yaWFsJTIwcG9ydHJhaXR8ZW58MHx8fHwxNzg1MjQzODY0fDA&ixlib=rb-4.1.0&q=85",
+      "description": "Young girl posing elegantly - Use as a smaller supporting image in the gallery layout."
+    }
+  ],
+  "libraries_to_install": [
+    "framer-motion",
+    "lenis",
+    "react-fast-marquee",
+    "lucide-react",
+    "clsx",
+    "tailwind-merge"
+  ],
+  "UNIVERSAL_GUIDELINES_FOR_MAIN_AGENT": [
+    "Do not converge toward generic outputs. Break standard grids. Use asymmetry.",
+    "Do NOT use complete transparent backgrounds in headers if content scrolls under them. Use a glass effect (backdrop-blur).",
+    "Avoid generic centered layouts. Use optical alignment over mathematical alignment.",
+    "Add 'data-testid' to ALL interactive elements.",
+    "Never use generic AI emojis.",
+    "Use 2-3x more spacing (padding/margin) than feels comfortable to achieve the 'editorial' magazine feel.",
+    "Add transitions for specific interactive elements (like hover:text-white transition-colors), but DO NOT use 'transition: all' as it breaks framer-motion transforms.",
+    "Use standard HTML/Tailwind for marketing layout components. Keep it extremely clean."
+  ]
+}
