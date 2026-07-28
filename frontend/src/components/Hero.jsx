@@ -1,0 +1,96 @@
+import { motion, useScroll, useTransform } from "framer-motion";
+import { useRef } from "react";
+import { HERO_PORTRAIT } from "../data";
+
+const line = {
+  hidden: { y: "110%" },
+  show: (i) => ({
+    y: "0%",
+    transition: { duration: 1.05, delay: 0.3 + i * 0.14, ease: [0.22, 1, 0.36, 1] },
+  }),
+};
+
+export default function Hero() {
+  const ref = useRef(null);
+  const { scrollYProgress } = useScroll({
+    target: ref,
+    offset: ["start start", "end start"],
+  });
+  const imgY = useTransform(scrollYProgress, [0, 1], [0, 140]);
+  const imgScale = useTransform(scrollYProgress, [0, 1], [1, 1.12]);
+
+  return (
+    <section
+      id="top"
+      ref={ref}
+      className="relative min-h-screen w-full overflow-hidden pt-28 md:pt-32"
+      data-testid="hero"
+    >
+      <div className="mx-auto max-w-[1400px] px-6 md:px-10 grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+        {/* Text */}
+        <div className="lg:col-span-7 order-2 lg:order-1">
+          <motion.p
+            initial={{ opacity: 0 }}
+            animate={{ opacity: 1 }}
+            transition={{ delay: 1.1, duration: 1 }}
+            className="text-[11px] md:text-xs tracking-[0.35em] uppercase text-muted mb-6"
+          >
+            Child Fashion Model · Print · Runway
+          </motion.p>
+
+          <h1 className="font-serif font-light leading-[0.82] tracking-tight text-charcoal text-[19vw] sm:text-[15vw] lg:text-[8.6vw]">
+            <span className="block overflow-hidden">
+              <motion.span custom={0} variants={line} initial="hidden" animate="show" className="block">
+                Janna
+              </motion.span>
+            </span>
+            <span className="block overflow-hidden italic pl-[0.06em] text-stone">
+              <motion.span custom={1} variants={line} initial="hidden" animate="show" className="block">
+                Schwartz
+              </motion.span>
+            </span>
+          </h1>
+
+          <motion.p
+            initial={{ opacity: 0, y: 12 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ delay: 1.3, duration: 1 }}
+            className="mt-8 max-w-md text-base md:text-lg leading-relaxed text-stone"
+          >
+            A young talent with a quiet, editorial presence. Available for
+            campaigns, lookbooks and runway — represented with care by her family.
+          </motion.p>
+        </div>
+
+        {/* Image */}
+        <div className="lg:col-span-5 order-1 lg:order-2">
+          <motion.div
+            initial={{ clipPath: "inset(100% 0 0 0)" }}
+            animate={{ clipPath: "inset(0% 0 0 0)" }}
+            transition={{ duration: 1.3, delay: 0.5, ease: [0.22, 1, 0.36, 1] }}
+            className="relative overflow-hidden"
+            style={{ borderTopLeftRadius: "9999px", borderTopRightRadius: "9999px" }}
+          >
+            <motion.img
+              src={HERO_PORTRAIT}
+              alt="Janna Schwartz"
+              style={{ y: imgY, scale: imgScale }}
+              className="w-full h-[52vh] lg:h-[74vh] object-cover object-top"
+              data-testid="hero-image"
+            />
+          </motion.div>
+        </div>
+      </div>
+
+      <motion.div
+        initial={{ opacity: 0 }}
+        animate={{ opacity: 1 }}
+        transition={{ delay: 1.6, duration: 1 }}
+        className="mx-auto max-w-[1400px] px-6 md:px-10 mt-10 flex items-center justify-between text-[11px] tracking-[0.2em] uppercase text-muted"
+      >
+        <span>Est. Portfolio 2026</span>
+        <span className="hidden sm:inline">Scroll to explore ↓</span>
+      </motion.div>
+    </section>
+  );
+}
