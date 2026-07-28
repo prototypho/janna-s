@@ -4,14 +4,31 @@ import { Volume2, VolumeX } from "lucide-react";
 
 export default function AudioPlayer() {
   const audioRef = useRef(null);
-  const [muted, setMuted] = useState(true);
+  const [muted, setMuted] = useState(false);
 
   useEffect(() => {
     const audio = audioRef.current;
     if (!audio) return;
     audio.volume = 0.35;
-    // Start muted so browsers allow autoplay; user unmutes with the button.
-    audio.play().catch(() => {});
+    audio.muted = false;
+
+    const tryPlay = () => audio.play().catch(() => {});
+    tryPlay();
+
+    // Fallback: if the browser blocks autoplay with sound, start on the
+    // first user interaction (only while still unmuted).
+    const onFirstInteraction = () => {
+      if (!audio.muted) tryPlay();
+      window.removeEventListener("pointerdown", onFirstInteraction);
+      window.removeEventListener("keydown", onFirstInteraction);
+    };
+    window.addEventListener("pointerdown", onFirstInteraction);
+    window.addEventListener("keydown", onFirstInteraction);
+
+    return () => {
+      window.removeEventListener("pointerdown", onFirstInteraction);
+      window.removeEventListener("keydown", onFirstInteraction);
+    };
   }, []);
 
   const toggle = () => {
@@ -25,7 +42,7 @@ export default function AudioPlayer() {
 
   return (
     <>
-      <audio ref={audioRef} src="/music/get-after-it.mp3" loop muted={muted} preload="auto" />
+      <audio ref={audioRef} src="/music/get-after-it.mp3" loop preload="auto" />
       <motion.button
         initial={{ opacity: 0, y: 20 }}
         animate={{ opacity: 1, y: 0 }}
@@ -50,7 +67,7 @@ export default function AudioPlayer() {
             ))}
           </span>
         )}
-        {muted ? "Ton an" : "Stumm"}
+        {muted ? "Aus" : "An"}
         {!muted && <Volume2 className="w-4 h-4" strokeWidth={1.5} />}
       </motion.button>
     </>
