@@ -28,6 +28,15 @@ export default function Footer({ onOpenLegal }) {
             >
               Datenschutz
             </button>
+            <span className="hidden sm:inline text-line/60">|</span>
+            <span className="flex items-center gap-2">
+              <span>Powered by</span>
+              <img 
+                src="/img/jr-developer-logo.png" 
+                alt="JR Developer" 
+                className="h-5 w-auto object-contain"
+              />
+            </span>
           </div>
           <div className="flex gap-6">
             <a href={`mailto:${CONTACT.email}`} className="hover:text-charcoal transition-colors" data-testid="footer-email">
