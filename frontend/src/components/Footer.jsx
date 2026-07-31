@@ -31,11 +31,18 @@ export default function Footer({ onOpenLegal }) {
             <span className="hidden sm:inline text-line/60">|</span>
             <span className="flex items-center gap-2">
               <span>Powered by</span>
-              <img 
-                src="/img/jr-developer-logo.png" 
-                alt="JR Developer" 
-                className="h-5 w-auto object-contain"
-              />
+              <a 
+                href="https://jr-developer.de/" 
+                target="_blank" 
+                rel="noopener noreferrer"
+                className="hover:opacity-80 transition-opacity"
+              >
+                <img 
+                  src="/img/dev_small.png" 
+                  alt="JR Developer" 
+                  className="h-14 w-auto object-contain"
+                />
+              </a>
             </span>
           </div>
           <div className="flex gap-6">

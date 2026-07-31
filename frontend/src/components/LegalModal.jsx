@@ -22,10 +22,7 @@ export default function LegalModal({ isOpen, onClose, type }) {
               <section className="space-y-3">
                 <h3 className="font-serif-display text-xl text-charcoal font-medium">Angaben gemäß § 5 TMG</h3>
                 <p className="font-medium text-charcoal">Ramona Schwartz</p>
-                <div className="p-4 bg-sand/50 rounded-lg border border-line/30">
-                  <p className="text-xs text-muted uppercase tracking-[0.1em] mb-1">Hinweis zur Adresse:</p>
-                  <p className="italic text-xs mb-2">Musterstraße 12, 12345 Musterstadt (Bitte durch Ihre tatsächliche Anschrift ersetzen)</p>
-                </div>
+                <p>Lissingerstr. 97a<br />54568 Gerolstein</p>
               </section>
 
               <section className="space-y-2">
@@ -143,8 +140,8 @@ export default function LegalModal({ isOpen, onClose, type }) {
                 <p>Die verantwortliche Stelle für die Datenverarbeitung auf dieser Website ist:</p>
                 <p className="font-medium text-charcoal">
                   Ramona Schwartz<br />
-                  Musterstraße 12<br />
-                  12345 Musterstadt
+                  Lissingerstr. 97a<br />
+                  54568 Gerolstein
                 </p>
                 <p>
                   Telefon: {CONTACT.phone}<br />

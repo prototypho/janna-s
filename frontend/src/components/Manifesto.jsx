@@ -48,6 +48,50 @@ export default function Manifesto() {
                 </div>
               </motion.div>
             ))}
+
+            {/* Model Profile / Steckbrief */}
+            <motion.div
+              custom={CHAPTERS.length}
+              variants={reveal}
+              initial="hidden"
+              whileInView="show"
+              viewport={{ once: true, margin: "-80px" }}
+              className="border-t border-line pt-6 flex gap-6 md:gap-10"
+              data-testid="about-details"
+            >
+              <span className="font-serif text-2xl md:text-3xl text-muted shrink-0">—</span>
+              <div className="w-full">
+                <h3 className="font-serif italic font-light text-3xl md:text-4xl mb-6 text-charcoal">
+                  Steckbrief
+                </h3>
+                <div className="grid grid-cols-2 md:grid-cols-3 gap-y-8 gap-x-6 max-w-xl">
+                  <div>
+                    <span className="text-[10px] tracking-[0.18em] uppercase text-muted block mb-1">Augenfarbe</span>
+                    <span className="text-base md:text-lg text-stone font-serif italic">Grün</span>
+                  </div>
+                  <div>
+                    <span className="text-[10px] tracking-[0.18em] uppercase text-muted block mb-1">Alter</span>
+                    <span className="text-base md:text-lg text-stone font-serif italic">11 Jahre</span>
+                  </div>
+                  <div>
+                    <span className="text-[10px] tracking-[0.18em] uppercase text-muted block mb-1">Größe</span>
+                    <span className="text-base md:text-lg text-stone font-serif italic">155 cm</span>
+                  </div>
+                  <div>
+                    <span className="text-[10px] tracking-[0.18em] uppercase text-muted block mb-1">Konfektionsgröße</span>
+                    <span className="text-base md:text-lg text-stone font-serif italic">32</span>
+                  </div>
+                  <div>
+                    <span className="text-[10px] tracking-[0.18em] uppercase text-muted block mb-1">Staatsangehörigkeit</span>
+                    <span className="text-base md:text-lg text-stone font-serif italic">Deutsch</span>
+                  </div>
+                  <div>
+                    <span className="text-[10px] tracking-[0.18em] uppercase text-muted block mb-1">Fremdsprache</span>
+                    <span className="text-base md:text-lg text-stone font-serif italic">Englisch</span>
+                  </div>
+                </div>
+              </div>
+            </motion.div>
           </div>
 
           <div className="lg:col-span-5 lg:sticky lg:top-28">
