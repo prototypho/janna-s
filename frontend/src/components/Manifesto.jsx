@@ -66,28 +66,28 @@ export default function Manifesto() {
                 </h3>
                 <div className="grid grid-cols-2 md:grid-cols-3 gap-y-8 gap-x-6 max-w-xl">
                   <div>
-                    <span className="text-[10px] tracking-[0.18em] uppercase text-muted block mb-1">Augenfarbe</span>
-                    <span className="text-base md:text-lg text-stone font-serif italic">Grün</span>
+                    <span className="text-xs md:text-sm tracking-[0.12em] uppercase font-bold text-charcoal block mb-1.5">Augenfarbe</span>
+                    <span className="text-lg md:text-xl text-charcoal font-serif font-bold italic">Grün</span>
                   </div>
                   <div>
-                    <span className="text-[10px] tracking-[0.18em] uppercase text-muted block mb-1">Alter</span>
-                    <span className="text-base md:text-lg text-stone font-serif italic">11 Jahre</span>
+                    <span className="text-xs md:text-sm tracking-[0.12em] uppercase font-bold text-charcoal block mb-1.5">Alter</span>
+                    <span className="text-lg md:text-xl text-charcoal font-serif font-bold italic">11 Jahre</span>
                   </div>
                   <div>
-                    <span className="text-[10px] tracking-[0.18em] uppercase text-muted block mb-1">Größe</span>
-                    <span className="text-base md:text-lg text-stone font-serif italic">155 cm</span>
+                    <span className="text-xs md:text-sm tracking-[0.12em] uppercase font-bold text-charcoal block mb-1.5">Größe</span>
+                    <span className="text-lg md:text-xl text-charcoal font-serif font-bold italic">155 cm</span>
                   </div>
                   <div>
-                    <span className="text-[10px] tracking-[0.18em] uppercase text-muted block mb-1">Konfektionsgröße</span>
-                    <span className="text-base md:text-lg text-stone font-serif italic">32</span>
+                    <span className="text-xs md:text-sm tracking-[0.12em] uppercase font-bold text-charcoal block mb-1.5">Konfektionsgröße</span>
+                    <span className="text-lg md:text-xl text-charcoal font-serif font-bold italic">32</span>
                   </div>
                   <div>
-                    <span className="text-[10px] tracking-[0.18em] uppercase text-muted block mb-1">Staatsangehörigkeit</span>
-                    <span className="text-base md:text-lg text-stone font-serif italic">Deutsch</span>
+                    <span className="text-xs md:text-sm tracking-[0.12em] uppercase font-bold text-charcoal block mb-1.5">Staatsangehörigkeit</span>
+                    <span className="text-lg md:text-xl text-charcoal font-serif font-bold italic">Deutsch</span>
                   </div>
                   <div>
-                    <span className="text-[10px] tracking-[0.18em] uppercase text-muted block mb-1">Fremdsprache</span>
-                    <span className="text-base md:text-lg text-stone font-serif italic">Englisch</span>
+                    <span className="text-xs md:text-sm tracking-[0.12em] uppercase font-bold text-charcoal block mb-1.5">Fremdsprache</span>
+                    <span className="text-lg md:text-xl text-charcoal font-serif font-bold italic">Englisch</span>
                   </div>
                 </div>
               </div>
