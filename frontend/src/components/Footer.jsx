@@ -1,0 +1,44 @@
+import { CONTACT } from "../data";
+
+export default function Footer({ onOpenLegal }) {
+  return (
+    <footer className="bg-pearl pt-20 pb-10" data-testid="footer">
+      <div className="mx-auto max-w-[1400px] px-6 md:px-10">
+        <img
+          src="/img/logo.png"
+          alt="Janna Schwartz"
+          className="w-full max-w-[150px] md:max-w-[220px] h-auto object-contain"
+        />
+        <div className="mt-10 border-t border-line pt-6 flex flex-col md:flex-row items-start md:items-center justify-between gap-6 text-xs tracking-[0.18em] uppercase text-muted">
+          <div className="flex flex-wrap items-center gap-x-6 gap-y-2">
+            <span>© {new Date().getFullYear()} Janna Schwartz</span>
+            <span className="hidden sm:inline text-line/60">|</span>
+            <button 
+              onClick={() => onOpenLegal?.("impressum")} 
+              className="hover:text-charcoal transition-colors cursor-pointer text-left focus:outline-none"
+              data-testid="footer-impressum"
+            >
+              Impressum
+            </button>
+            <span className="hidden sm:inline text-line/60">|</span>
+            <button 
+              onClick={() => onOpenLegal?.("datenschutz")} 
+              className="hover:text-charcoal transition-colors cursor-pointer text-left focus:outline-none"
+              data-testid="footer-datenschutz"
+            >
+              Datenschutz
+            </button>
+          </div>
+          <div className="flex gap-6">
+            <a href={`mailto:${CONTACT.email}`} className="hover:text-charcoal transition-colors" data-testid="footer-email">
+              {CONTACT.email}
+            </a>
+            <a href={`tel:${CONTACT.phone.replace(/[^+\d]/g, "")}`} className="hover:text-charcoal transition-colors" data-testid="footer-phone">
+              {CONTACT.phone}
+            </a>
+          </div>
+        </div>
+      </div>
+    </footer>
+  );
+}
