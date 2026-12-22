@@ -100,14 +100,14 @@ export default function Gallery() {
 
           {/* firmagallery.png signature */}
           <img
-            src="/img/firmagallery.png"
+            src={`${process.env.PUBLIC_URL}/img/firmagallery.png`}
             alt="Signature"
             className="sm:absolute bottom-12 sm:bottom-20 md:bottom-32 lg:bottom-44 left-[10%] sm:left-[35%] md:left-[35%] h-16 sm:h-20 md:h-28 lg:h-36 w-auto object-contain z-10 mx-auto mt-8 sm:mt-0"
           />
 
           {/* Janna sitting overlay (fondogalerry.png) */}
           <img
-            src="/img/fondogalerry.png"
+            src={`${process.env.PUBLIC_URL}/img/fondogalerry.png`}
             alt="Janna sitting"
             className="hidden sm:block sm:absolute right-0 md:right-0 bottom-[-36px] md:bottom-[-217px] h-auto sm:h-[440px] md:h-[580px] lg:h-[850px] w-auto object-contain z-20"
           />

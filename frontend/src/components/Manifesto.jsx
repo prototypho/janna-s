@@ -103,7 +103,7 @@ export default function Manifesto() {
               className="overflow-hidden"
             >
               <img
-                src="/img/uber.png"
+                src={`${process.env.PUBLIC_URL}/img/uber.png`}
                 alt="Portrait of Janna"
                 className="w-full h-[60vh] object-cover"
                 data-testid="about-image"

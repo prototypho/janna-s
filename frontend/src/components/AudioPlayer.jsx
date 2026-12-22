@@ -36,7 +36,7 @@ export default function AudioPlayer() {
 
   return (
     <>
-      <audio ref={audioRef} src="/music/paradise.mp3" loop preload="auto" />
+      <audio ref={audioRef} src={`${process.env.PUBLIC_URL}/music/paradise.mp3`} loop preload="auto" />
 
       {/* Intro gate: the click guarantees audio starts with sound everywhere */}
       <AnimatePresence>
@@ -53,7 +53,7 @@ export default function AudioPlayer() {
 
             <div className="absolute right-0 top-0 bottom-0 w-full md:w-1/2 h-full pointer-events-none z-0">
               <img
-                src="/img/caraini.jpg"
+                src={`${process.env.PUBLIC_URL}/img/caraini.jpg`}
                 alt=""
                 className="w-full h-full object-cover opacity-30"
               />
@@ -70,7 +70,7 @@ export default function AudioPlayer() {
                 Kindermodel · Print · Laufsteg · Schauspielerin
               </motion.p>
               <motion.img
-                src="/img/ini.png"
+                src={`${process.env.PUBLIC_URL}/img/ini.png`}
                 alt="Janna Schwartz"
                 initial={{ opacity: 0, y: 20 }}
                 animate={{ opacity: 1, y: 0 }}

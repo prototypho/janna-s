@@ -6,7 +6,7 @@ export default function Footer({ onOpenLegal }) {
       <div className="mx-auto max-w-[1400px] px-6 md:px-10">
         <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-8">
           <img
-            src="/img/logo.png"
+            src={`${process.env.PUBLIC_URL}/img/logo.png`}
             alt="Janna Schwartz"
             className="w-full max-w-[150px] md:max-w-[220px] h-auto object-contain"
           />
@@ -19,7 +19,7 @@ export default function Footer({ onOpenLegal }) {
               className="hover:opacity-80 transition-opacity"
             >
               <img
-                src="/img/lilalaune.png"
+                src={`${process.env.PUBLIC_URL}/img/lilalaune.png`}
                 alt="Lilalaune Kids"
                 className="h-10 md:h-12 w-auto object-contain"
               />
@@ -55,7 +55,7 @@ export default function Footer({ onOpenLegal }) {
                 className="hover:opacity-80 transition-opacity"
               >
                 <img 
-                  src="/img/dev_small.png" 
+                  src={`${process.env.PUBLIC_URL}/img/dev_small.png`} 
                   alt="JR Developer" 
                   className="h-14 w-auto object-contain"
                 />

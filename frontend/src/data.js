@@ -7,43 +7,43 @@ export const CONTACT = {
 
 export const GALLERY = [
   {
-    url: "/img/gallery/1.jpg",
+    url: `${process.env.PUBLIC_URL}/img/gallery/1.jpg`,
     tall: true,
   },
   {
-    url: "/img/gallery/2.jpg",
+    url: `${process.env.PUBLIC_URL}/img/gallery/2.jpg`,
     tall: false,
   },
   {
-    url: "/img/gallery/3.jpg",
+    url: `${process.env.PUBLIC_URL}/img/gallery/3.jpg`,
     tall: false,
   },
   {
-    url: "/img/gallery/4.jpg",
+    url: `${process.env.PUBLIC_URL}/img/gallery/4.jpg`,
     tall: true,
   },
   {
-    url: "/img/gallery/5.jpg",
+    url: `${process.env.PUBLIC_URL}/img/gallery/5.jpg`,
     tall: false,
   },
   {
-    url: "/img/gallery/6.jpg",
+    url: `${process.env.PUBLIC_URL}/img/gallery/6.jpg`,
     tall: true,
   },
   {
-    url: "/img/gallery/7.jpg",
+    url: `${process.env.PUBLIC_URL}/img/gallery/7.jpg`,
     tall: false,
   },
   {
-    url: "/img/gallery/8.jpg",
+    url: `${process.env.PUBLIC_URL}/img/gallery/8.jpg`,
     tall: true,
   },
   {
-    url: "/img/gallery/9.jpg",
+    url: `${process.env.PUBLIC_URL}/img/gallery/9.jpg`,
     tall: false,
   },
   {
-    url: "/img/gallery/10.jpg",
+    url: `${process.env.PUBLIC_URL}/img/gallery/10.jpg`,
     tall: true,
   },
 ];

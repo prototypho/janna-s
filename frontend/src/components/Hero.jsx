@@ -40,7 +40,7 @@ export default function Hero() {
 
           <div className="relative w-full h-72 sm:h-96 my-8">
             <motion.img
-              src="/img/hero.png"
+              src={`${process.env.PUBLIC_URL}/img/hero.png`}
               alt="Janna Schwartz"
               initial={{ opacity: 0, y: 15 }}
               animate={{ opacity: 1, y: 0 }}
@@ -70,7 +70,7 @@ export default function Hero() {
             style={{ borderTopLeftRadius: "9999px", borderTopRightRadius: "9999px" }}
           >
             <motion.img
-              src="/img/jannahero2.jpg"
+              src={`${process.env.PUBLIC_URL}/img/jannahero2.jpg`}
               alt="Janna Schwartz"
               style={{ y: imgY, scale: imgScale }}
               className="w-full h-[52vh] lg:h-[74vh] object-cover object-top"

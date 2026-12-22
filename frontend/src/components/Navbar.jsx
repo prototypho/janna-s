@@ -37,7 +37,7 @@ export default function Navbar() {
           data-testid="nav-logo"
           className="flex items-center"
         >
-          <img src="/img/logo.png" alt="Janna Schwartz" className="h-8 md:h-20 w-auto object-contain" />
+          <img src={`${process.env.PUBLIC_URL}/img/logo.png`} alt="Janna Schwartz" className="h-8 md:h-20 w-auto object-contain" />
         </button>
         <ul className="flex items-center gap-6 md:gap-10">
           {LINKS.map((l) => (
